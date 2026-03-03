@@ -1,3 +1,5 @@
+<!-- This is a random comment added as per SCRUM-2 -->
+
 ## Getting Started
 
 To get started with the project, follow these steps:
