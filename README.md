@@ -17,3 +17,7 @@ yarn run dev
 3. After the server starts, open your browser and navigate to [http://localhost:3000](http://localhost:3000) to see the result.
 
 Feel free to explore the project and make any necessary changes to suit your needs.
+
+---
+
+"The only way to do great work is to love what you do." - Steve Jobs
